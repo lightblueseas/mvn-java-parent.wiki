@@ -12,3 +12,9 @@ For check if javadoc are valid you can run following command:
 mvn -B -Dmaven.test.skip=true -DskipTests --threads 8 javadoc:javadoc
 ```
 This is important if you want to deploy.
+
+For deploy on the sonatype maven repository you can run following command:
+```bash
+mvn -Poss.sonatype.org-staged-release -B --threads 8 clean deploy
+```
+Note you must have a sonatype account for do this.
